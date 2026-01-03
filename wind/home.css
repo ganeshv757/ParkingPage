@@ -1,0 +1,82 @@
+/* home.css - Add these to your existing CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+@layer components {
+  /* ... your existing styles ... */
+  
+  /* Countdown Card Styles */
+  .card-countdown {
+    @apply border border-gray-200 overflow-hidden;
+  }
+  
+  .countdown-item {
+    @apply bg-gray-50 rounded-xl p-4 text-center transition-all duration-300 hover:bg-gray-100 hover:shadow-md;
+  }
+  
+  .countdown-number {
+    @apply text-3xl xs:text-4xl font-bold text-gray-900 mb-1;
+  }
+  
+  .countdown-label {
+    @apply text-sm xs:text-base text-gray-600 uppercase tracking-wider font-medium;
+  }
+  
+  .social-icon-countdown {
+    @apply w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-gray-900 hover:text-white transition-all duration-300 ease-in-out;
+  }
+  
+  /* Ensure the checkbox looks good */
+  input[type="checkbox"] {
+    @apply w-4 h-4;
+  }
+  
+  /* ... rest of your existing styles ... */
+  
+  .container-custom {
+    @apply w-full mx-auto px-4
+           xs:max-w-[480px] xs:px-6
+           sm:max-w-[640px]
+           md:max-w-[768px]
+           lg:max-w-[1024px] lg:px-8
+           xl:max-w-[1280px]
+           2xl:max-w-[1536px];
+  }
+  
+  .btn-primary {
+    @apply bg-gray-900 hover:bg-gray-800 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 ease-in-out hover:-translate-y-1;
+  }
+  
+  .social-icon {
+    @apply text-gray-600 hover:text-gray-900 transition-all duration-300 ease-in-out hover:scale-110;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-400 focus:border-transparent transition-all duration-300;
+  }
+  
+  .hero-title {
+    @apply text-4xl xs:text-5xl sm:text-6xl md:text-7xl font-black tracking-tight;
+  }
+  
+  .hero-subtitle {
+    @apply text-xl xs:text-2xl sm:text-3xl md:text-4xl font-bold text-gray-700;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 transition-all duration-300 hover:shadow-xl;
+  }
+  
+  /* ... rest of your existing styles ... */
+}
